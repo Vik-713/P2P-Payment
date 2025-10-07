@@ -1,0 +1,128 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P Pay</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/4f8f5a7d48.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js"></script>
+    <script type="module" src="script.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <div class="navbar">
+            <h1 class="logo">P2P Pay</h1>
+            <ul class="nav-links" id="authNavLinks">
+                <li><a href="dashboard.html" class="nav-active">Dashboard</a></li>
+                <li><a href="payment.html">Make Payment</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </div>
+    </header>
+    <main class="main-container">
+        <section class="dashboard-section">
+            <div class="dashboard-card">
+                <h2>Welcome, <span id="userName">User</span></h2>
+                <p class="auth-subtitle">Manage your payments and account</p>
+                <div class="user-info">
+                    <p><strong>Account Number:</strong> <span id="accountNumber">Loading...</span></p>
+                    <p><strong>Balance:</strong> <span id="accountBalance">Loading...</span></p>
+                </div>
+                <h> </h>
+                <div class="transaction-history">
+                    <h2>Transaction History</h2>
+                    <table id="transactionTable">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Recipient</th>
+                                <th>Amount</th>
+                                <th>Channel</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactionBody">
+                            <tr>
+                                <td colspan="5">Loading transactions...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        © 2025 P2P Pay. All rights reserved.
+    </footer>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98a5ac509a7daf19',t:'MTc1OTc1OTEwMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+ -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P Pay</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <header class="main-header">
+        <h1 class="logo">P2P Pay</h1>
+        <nav class="nav-links">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="payment.html">Make Payment</a>
+            <a href="account.html">Account</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <section class="dashboard-section">
+            <h2>Welcome, <span id="userName">User</span></h2>
+            <p>Manage your payments and account</p>
+            <div class="user-info">
+                <p>Account Number: <span id="accountNumber">Loading...</span></p>
+                <p>Balance: <span id="accountBalance">Loading...</span></p>
+            </div>
+            <div class="transaction-section">
+                <div class="transaction-header">
+                    <h3>Transaction History</h3>
+                    <p class="transaction-count">Total Transactions: <span id="transactionCount">0</span></p>
+                </div>
+                <div class="transaction-history">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Recipient</th>
+                                <th>Amount</th>
+                                <th>Channel</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactionTableBody">
+                            <tr>
+                                <td colspan="5">Loading transactions...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <button id="loadMoreButton" class="action-button">Load More</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 P2P Pay. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
